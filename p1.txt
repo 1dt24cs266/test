@@ -1,0 +1,5 @@
+hello from git
+[A[A[C[C[C[C[C[A[C[C[C[C[C[C[C[C cd 1dt24cs266
+bash: cd: 1dt24cs266
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C: No such file or directory
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
